@@ -20,28 +20,29 @@
     "created_at": "2026-12-06T04:58:45.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 23,
-      "like_count": 1,
+      "impression_count": 53,
+      "like_count": 2,
       "quote_count": 0,
       "reply_count": 0,
       "retweet_count": 1
     },
     "published_at": "2026-12-06T04:58:45.000Z",
     "likers": [
+      "2016550762474799104",
       "2067754680726265856"
     ],
     "retweeters": [
       "2067754680726265856"
     ],
-    "last_checked_like_count": 1,
+    "last_checked_like_count": 2,
     "last_checked_retweet_count": 1,
-    "fetched_at": "2026-12-06T05:41:05.921Z"
+    "fetched_at": "2026-12-06T11:31:25.354Z"
   },
   "2129350172190642472": {
     "created_at": "2026-12-05T23:00:17.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 67,
+      "impression_count": 82,
       "like_count": 6,
       "quote_count": 0,
       "reply_count": 0,
@@ -71,7 +72,7 @@
     "created_at": "2026-12-05T20:16:01.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 14,
+      "impression_count": 15,
       "like_count": 1,
       "quote_count": 0,
       "reply_count": 1,
@@ -92,7 +93,7 @@
     "created_at": "2026-12-05T16:00:09.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 132,
+      "impression_count": 147,
       "like_count": 4,
       "quote_count": 0,
       "reply_count": 1,
@@ -153,7 +154,7 @@
     "created_at": "2026-12-05T14:48:40.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 69,
+      "impression_count": 75,
       "like_count": 3,
       "quote_count": 0,
       "reply_count": 1,
@@ -176,7 +177,7 @@
     "created_at": "2026-12-05T14:18:36.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 94,
+      "impression_count": 100,
       "like_count": 3,
       "quote_count": 0,
       "reply_count": 1,
@@ -200,7 +201,7 @@
     "created_at": "2026-12-05T14:11:03.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 104,
+      "impression_count": 109,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 0,
@@ -217,7 +218,7 @@
     "created_at": "2026-12-05T14:06:37.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 9,
+      "impression_count": 12,
       "like_count": 1,
       "quote_count": 0,
       "reply_count": 1,
@@ -238,7 +239,7 @@
     "created_at": "2026-12-05T12:49:00.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 267,
+      "impression_count": 289,
       "like_count": 9,
       "quote_count": 1,
       "reply_count": 1,
@@ -270,7 +271,7 @@
     "created_at": "2026-12-05T12:44:38.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 58,
+      "impression_count": 69,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 0,
@@ -287,7 +288,7 @@
     "created_at": "2026-12-05T12:06:31.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 39,
+      "impression_count": 44,
       "like_count": 2,
       "quote_count": 0,
       "reply_count": 1,
@@ -307,7 +308,7 @@
     "created_at": "2026-12-05T09:48:43.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 79,
+      "impression_count": 83,
       "like_count": 3,
       "quote_count": 0,
       "reply_count": 1,
@@ -332,7 +333,7 @@
     "created_at": "2026-12-04T23:00:10.000Z",
     "public_metrics": {
       "bookmark_count": 1,
-      "impression_count": 98,
+      "impression_count": 100,
       "like_count": 7,
       "quote_count": 0,
       "reply_count": 3,
@@ -381,7 +382,7 @@
     "created_at": "2026-12-04T19:58:30.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 98,
+      "impression_count": 103,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 0,
@@ -398,7 +399,7 @@
     "created_at": "2026-12-04T14:38:53.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 46,
+      "impression_count": 47,
       "like_count": 1,
       "quote_count": 0,
       "reply_count": 0,
@@ -417,7 +418,7 @@
     "created_at": "2026-12-04T13:53:14.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 175,
+      "impression_count": 179,
       "like_count": 8,
       "quote_count": 1,
       "reply_count": 2,
@@ -448,7 +449,7 @@
     "created_at": "2026-12-04T13:42:52.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 23,
+      "impression_count": 24,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 0,
@@ -465,7 +466,7 @@
     "created_at": "2026-12-04T13:13:59.000Z",
     "public_metrics": {
       "bookmark_count": 1,
-      "impression_count": 180,
+      "impression_count": 181,
       "like_count": 1,
       "quote_count": 0,
       "reply_count": 0,
@@ -5563,15 +5564,189 @@
       "retweet_count": 6
     }
   },
-  "2118584520131973291": {
-    "created_at": "2026-11-06T06:01:25.000Z",
+  "2129530470656303351": {
+    "created_at": "2026-12-06T10:56:43.000Z",
     "public_metrics": {
       "bookmark_count": 0,
-      "impression_count": 266,
-      "like_count": 15,
+      "impression_count": 15,
+      "like_count": 0,
       "quote_count": 0,
-      "reply_count": 7,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T10:56:43.000Z",
+    "likers": [],
+    "retweeters": [],
+    "last_checked_like_count": 0,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:23.276Z"
+  },
+  "2129527904123977971": {
+    "created_at": "2026-12-06T10:46:31.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 29,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 1
+    },
+    "published_at": "2026-12-06T10:46:31.000Z",
+    "likers": [
+      "2076304723192475649"
+    ],
+    "retweeters": [
+      "2076304723192475649"
+    ],
+    "last_checked_like_count": 1,
+    "last_checked_retweet_count": 1,
+    "fetched_at": "2026-12-06T11:31:23.565Z"
+  },
+  "2129525449181278553": {
+    "created_at": "2026-12-06T10:36:46.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 20,
+      "like_count": 2,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T10:36:46.000Z",
+    "likers": [
+      "2017205087454801920",
+      "1902426675188740096"
+    ],
+    "retweeters": [],
+    "last_checked_like_count": 2,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:23.776Z"
+  },
+  "2129460930098389443": {
+    "created_at": "2026-12-06T06:20:23.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 24,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T06:20:23.000Z",
+    "likers": [],
+    "retweeters": [],
+    "last_checked_like_count": 0,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:23.953Z"
+  },
+  "2129460210158948639": {
+    "created_at": "2026-12-06T06:17:32.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 11,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T06:17:32.000Z",
+    "likers": [
+      "1084513356667592706"
+    ],
+    "retweeters": [],
+    "last_checked_like_count": 0,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:24.137Z"
+  },
+  "2129459861784297900": {
+    "created_at": "2026-12-06T06:16:09.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 39,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "published_at": "2026-12-06T06:16:09.000Z",
+    "likers": [
+      "1902426675188740096",
+      "1777144620599656448",
+      "2017205087454801920"
+    ],
+    "retweeters": [
+      "1902426675188740096"
+    ],
+    "last_checked_like_count": 3,
+    "last_checked_retweet_count": 1,
+    "fetched_at": "2026-12-06T11:31:24.428Z"
+  },
+  "2129459046000349202": {
+    "created_at": "2026-12-06T06:12:54.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T06:12:54.000Z",
+    "likers": [],
+    "retweeters": [],
+    "last_checked_like_count": 0,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:24.600Z"
+  },
+  "2129457097016295647": {
+    "created_at": "2026-12-06T06:05:09.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 253,
+      "like_count": 8,
+      "quote_count": 1,
+      "reply_count": 6,
       "retweet_count": 5
-    }
+    },
+    "published_at": "2026-12-06T06:05:09.000Z",
+    "likers": [
+      "1778083287237357570",
+      "1902426675188740096",
+      "2109950240685985792",
+      "2016550762474799104",
+      "1959965664032251904",
+      "2017205087454801920",
+      "2047418686261403648",
+      "1777144620599656448"
+    ],
+    "retweeters": [
+      "1778083287237357570",
+      "1902426675188740096",
+      "2109950240685985792",
+      "2016550762474799104",
+      "2017205087454801920"
+    ],
+    "last_checked_like_count": 8,
+    "last_checked_retweet_count": 5,
+    "fetched_at": "2026-12-06T11:31:24.921Z"
+  },
+  "2129455666574274963": {
+    "created_at": "2026-12-06T05:59:28.000Z",
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "published_at": "2026-12-06T05:59:28.000Z",
+    "likers": [
+      "2017205087454801920"
+    ],
+    "retweeters": [],
+    "last_checked_like_count": 1,
+    "last_checked_retweet_count": 0,
+    "fetched_at": "2026-12-06T11:31:25.146Z"
   }
 }
