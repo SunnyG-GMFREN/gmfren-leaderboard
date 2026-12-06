@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:42:08.910Z",
+  "generated_at": "2026-12-06T19:59:25.609Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,9 +7,9 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 485,
+  "tracked_posts": 491,
   "last_full_sweep": "2026-12-06T11:42:08.910Z",
-  "estimated_month_spend_usd": 3.62,
+  "estimated_month_spend_usd": 3.919,
   "budget_month_usd": 15,
   "leaderboard": [
     {
@@ -17,10 +17,10 @@
       "username": "KatheleenLori",
       "name": "KTY' FRENS",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2103890497731432448/YmwBDVf2_normal.jpg",
-      "likes": 43,
-      "reposts": 24,
-      "replies": 47,
-      "score": 232,
+      "likes": 47,
+      "reposts": 28,
+      "replies": 50,
+      "score": 253,
       "rank": 1
     },
     {
@@ -28,10 +28,10 @@
       "username": "kambing142557",
       "name": "Angelino Da Silva🌛",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2101271147879055360/oJ0AT9sk_normal.jpg",
-      "likes": 28,
+      "likes": 31,
       "reposts": 16,
       "replies": 35,
-      "score": 165,
+      "score": 168,
       "rank": 2
     },
     {
@@ -39,16 +39,16 @@
       "username": "Everything6900",
       "name": "Everything Is A Memecoin",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2067755629498740736/9-lSsVJr_normal.jpg",
-      "likes": 24,
-      "reposts": 19,
-      "replies": 20,
-      "score": 122,
+      "likes": 31,
+      "reposts": 25,
+      "replies": 23,
+      "score": 150,
       "rank": 3
     },
     {
       "user_id": "1959965664032251904",
       "username": "RyderGroveStret",
-      "name": "Ryder♻",
+      "name": "Ryder",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2129370876856745984/NBEioST3_normal.jpg",
       "likes": 3,
       "reposts": 0,
@@ -72,10 +72,10 @@
       "username": "Brunozeal445",
       "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2120632207865749504/mygQ1q_m_normal.jpg",
-      "likes": 22,
-      "reposts": 13,
+      "likes": 23,
+      "reposts": 14,
       "replies": 13,
-      "score": 87,
+      "score": 90,
       "rank": 6
     },
     {
@@ -83,10 +83,10 @@
       "username": "JFlow53",
       "name": "John 🌹",
       "profile_image_url": "https://pbs.twimg.com/profile_images/1951173782053568513/8mzosUec_normal.jpg",
-      "likes": 13,
+      "likes": 15,
       "reposts": 8,
       "replies": 16,
-      "score": 77,
+      "score": 79,
       "rank": 7
     },
     {
@@ -116,10 +116,10 @@
       "username": "Azarartistnft",
       "name": "Azar",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2063609211289001984/6vHO_4pD_normal.jpg",
-      "likes": 5,
-      "reposts": 3,
-      "replies": 18,
-      "score": 65,
+      "likes": 7,
+      "reposts": 4,
+      "replies": 19,
+      "score": 72,
       "rank": 10
     },
     {
@@ -219,6 +219,17 @@
       "rank": 19
     },
     {
+      "user_id": "1649603197584003072",
+      "username": "BIENVENIDO1971",
+      "name": "BIENVENIDO DECAMPS",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/1782271259553730560/NJeK-3Xp_normal.jpg",
+      "likes": 10,
+      "reposts": 2,
+      "replies": 1,
+      "score": 17,
+      "rank": 20
+    },
+    {
       "user_id": "1923980807716339716",
       "username": "Stevenaustin222",
       "name": "LORD-kin⚠️",
@@ -227,7 +238,7 @@
       "reposts": 3,
       "replies": 2,
       "score": 17,
-      "rank": 20
+      "rank": 21
     },
     {
       "user_id": "2115050620961075200",
@@ -238,7 +249,7 @@
       "reposts": 2,
       "replies": 4,
       "score": 17,
-      "rank": 21
+      "rank": 22
     },
     {
       "user_id": "1325283492188577793",
@@ -249,7 +260,7 @@
       "reposts": 3,
       "replies": 2,
       "score": 16,
-      "rank": 22
+      "rank": 23
     },
     {
       "user_id": "2122765883659415552",
@@ -260,17 +271,6 @@
       "reposts": 0,
       "replies": 5,
       "score": 16,
-      "rank": 23
-    },
-    {
-      "user_id": "1649603197584003072",
-      "username": "BIENVENIDO1971",
-      "name": "BIENVENIDO DECAMPS",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/1782271259553730560/NJeK-3Xp_normal.jpg",
-      "likes": 9,
-      "reposts": 1,
-      "replies": 1,
-      "score": 14,
       "rank": 24
     },
     {
