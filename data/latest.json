@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:02:41.003Z",
+  "generated_at": "2026-12-08T02:07:39.787Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,9 +7,9 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 501,
+  "tracked_posts": 506,
   "last_full_sweep": "2026-12-07T13:02:41.003Z",
-  "estimated_month_spend_usd": 5.629,
+  "estimated_month_spend_usd": 5.99,
   "budget_month_usd": 15,
   "leaderboard": [
     {
@@ -17,32 +17,32 @@
       "username": "KatheleenLori",
       "name": "KTY' FRENS",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2103890497731432448/YmwBDVf2_normal.jpg",
-      "likes": 53,
-      "reposts": 31,
-      "replies": 52,
-      "score": 271,
+      "likes": 55,
+      "reposts": 32,
+      "replies": 53,
+      "score": 278,
       "rank": 1
-    },
-    {
-      "user_id": "2067754680726265856",
-      "username": "Everything6900",
-      "name": "Everything Is A Memecoin",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2067755629498740736/9-lSsVJr_normal.jpg",
-      "likes": 41,
-      "reposts": 33,
-      "replies": 26,
-      "score": 185,
-      "rank": 2
     },
     {
       "user_id": "1902426675188740096",
       "username": "kambing142557",
       "name": "Angelino Da Silva🌛",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2101271147879055360/oJ0AT9sk_normal.jpg",
-      "likes": 36,
-      "reposts": 20,
+      "likes": 39,
+      "reposts": 21,
       "replies": 36,
-      "score": 184,
+      "score": 189,
+      "rank": 2
+    },
+    {
+      "user_id": "2067754680726265856",
+      "username": "Everything6900",
+      "name": "Everything Is A Memecoin",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2067755629498740736/9-lSsVJr_normal.jpg",
+      "likes": 42,
+      "reposts": 34,
+      "replies": 26,
+      "score": 188,
       "rank": 3
     },
     {
@@ -57,14 +57,14 @@
       "rank": 4
     },
     {
-      "user_id": "2017205087454801920",
-      "username": "wenayaya",
-      "name": "wennyprisiskafebriani",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2128143221264097280/tbSssrB__normal.jpg",
-      "likes": 26,
-      "reposts": 1,
-      "replies": 24,
-      "score": 100,
+      "user_id": "2109950240685985792",
+      "username": "Brunozeal445",
+      "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2120632207865749504/mygQ1q_m_normal.jpg",
+      "likes": 27,
+      "reposts": 17,
+      "replies": 15,
+      "score": 106,
       "rank": 5
     },
     {
@@ -72,21 +72,21 @@
       "username": "JFlow53",
       "name": "John 🌹",
       "profile_image_url": "https://pbs.twimg.com/profile_images/1951173782053568513/8mzosUec_normal.jpg",
-      "likes": 19,
+      "likes": 20,
       "reposts": 12,
-      "replies": 18,
-      "score": 97,
+      "replies": 19,
+      "score": 101,
       "rank": 6
     },
     {
-      "user_id": "2109950240685985792",
-      "username": "Brunozeal445",
-      "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2120632207865749504/mygQ1q_m_normal.jpg",
-      "likes": 24,
-      "reposts": 15,
-      "replies": 14,
-      "score": 96,
+      "user_id": "2017205087454801920",
+      "username": "wenayaya",
+      "name": "wennyprisiskafebriani",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2128143221264097280/tbSssrB__normal.jpg",
+      "likes": 27,
+      "reposts": 1,
+      "replies": 24,
+      "score": 101,
       "rank": 7
     },
     {
@@ -94,10 +94,10 @@
       "username": "Dejidcreator",
       "name": "dejidcreator",
       "profile_image_url": "https://pbs.twimg.com/profile_images/1716136738412793858/kRQe5cWi_normal.jpg",
-      "likes": 19,
-      "reposts": 18,
+      "likes": 20,
+      "reposts": 19,
       "replies": 10,
-      "score": 85,
+      "score": 88,
       "rank": 8
     },
     {
@@ -105,10 +105,10 @@
       "username": "GorillagemsX",
       "name": "Gorilla Gems Crypto 🎒",
       "profile_image_url": "https://pbs.twimg.com/profile_images/2041615534496862208/o2rRWVWf_normal.jpg",
-      "likes": 21,
+      "likes": 24,
       "reposts": 1,
       "replies": 17,
-      "score": 74,
+      "score": 77,
       "rank": 9
     },
     {
@@ -186,6 +186,17 @@
       "rank": 16
     },
     {
+      "user_id": "1807231226656309248",
+      "username": "AI_Alpha_Wolf",
+      "name": "AI Alpha Wolf",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2121236107710898176/LGxxQeBk_normal.jpg",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 4,
+      "score": 23,
+      "rank": 17
+    },
+    {
       "user_id": "1799044165340401664",
       "username": "Bgzyy17",
       "name": "Oleguns17🐇",
@@ -194,17 +205,6 @@
       "reposts": 0,
       "replies": 4,
       "score": 22,
-      "rank": 17
-    },
-    {
-      "user_id": "1807231226656309248",
-      "username": "AI_Alpha_Wolf",
-      "name": "AI Alpha Wolf",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2121236107710898176/LGxxQeBk_normal.jpg",
-      "likes": 9,
-      "reposts": 0,
-      "replies": 4,
-      "score": 21,
       "rank": 18
     },
     {
@@ -219,6 +219,17 @@
       "rank": 19
     },
     {
+      "user_id": "1649603197584003072",
+      "username": "BIENVENIDO1971",
+      "name": "BIENVENIDO DECAMPS",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/1782271259553730560/NJeK-3Xp_normal.jpg",
+      "likes": 13,
+      "reposts": 2,
+      "replies": 1,
+      "score": 20,
+      "rank": 20
+    },
+    {
       "user_id": "2115050620961075200",
       "username": "GMFRENSUPPORT",
       "name": "GMFRENS SUPPORTERS 🌞",
@@ -227,17 +238,6 @@
       "reposts": 3,
       "replies": 4,
       "score": 20,
-      "rank": 20
-    },
-    {
-      "user_id": "1649603197584003072",
-      "username": "BIENVENIDO1971",
-      "name": "BIENVENIDO DECAMPS",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/1782271259553730560/NJeK-3Xp_normal.jpg",
-      "likes": 11,
-      "reposts": 2,
-      "replies": 1,
-      "score": 18,
       "rank": 21
     },
     {
@@ -354,7 +354,7 @@
       "user_id": "1595863730075615236",
       "username": "LavoratoDante",
       "name": "Dante_AF",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2129331497656057856/fGtDX2EA_normal.jpg",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2129797930877853696/VNbigCqP_normal.jpg",
       "likes": 0,
       "reposts": 0,
       "replies": 3,
