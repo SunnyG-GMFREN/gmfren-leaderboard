@@ -1,13 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-11-10",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0,
-      "score": 0
-    },
-    {
       "date": "2026-11-11",
       "likes": 0,
       "reposts": 0,
@@ -39,8 +32,8 @@
       "date": "2026-11-15",
       "likes": 0,
       "reposts": 0,
-      "replies": 27,
-      "score": 81
+      "replies": 28,
+      "score": 84
     },
     {
       "date": "2026-11-16",
@@ -191,35 +184,35 @@
     },
     {
       "date": "2026-12-07",
-      "likes": 46,
+      "likes": 45,
       "reposts": 26,
       "replies": 8,
-      "score": 122
+      "score": 121
     },
     {
       "date": "2026-12-08",
-      "likes": 105,
-      "reposts": 44,
+      "likes": 103,
+      "reposts": 43,
       "replies": 5,
-      "score": 208
+      "score": 204
     },
     {
       "date": "2026-12-09",
-      "likes": 24,
+      "likes": 23,
       "reposts": 12,
-      "replies": 9,
-      "score": 75
+      "replies": 11,
+      "score": 80
+    },
+    {
+      "date": "2026-12-10",
+      "likes": 8,
+      "reposts": 3,
+      "replies": 0,
+      "score": 14
     }
   ],
   "per_user_daily": {
     "2869251": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -422,16 +415,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 1
-      }
-    ],
-    "169162182": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "169162182": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -630,6 +623,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -638,13 +638,6 @@
     ],
     "183222624": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -842,6 +835,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -850,13 +850,6 @@
     ],
     "186195415": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -1054,6 +1047,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -1062,13 +1062,6 @@
     ],
     "381838841": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -1270,16 +1263,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "617408244": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "617408244": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -1482,16 +1475,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "744314137": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "744314137": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -1694,16 +1687,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1671573342": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1671573342": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -1906,16 +1899,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2362604755": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2362604755": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -2118,17 +2111,17 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
       }
     ],
     "2506260212": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -2326,20 +2319,232 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
       }
     ],
-    "3278828737": [
+    "2874186052": [
       {
-        "date": "2026-11-10",
+        "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
       },
+      {
+        "date": "2026-11-12",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-13",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-14",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-15",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-11-16",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-17",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-18",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-19",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-20",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-21",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-22",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-23",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-24",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-25",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-27",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-28",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-29",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-30",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-01",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-02",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-03",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-04",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-05",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-06",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-07",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-08",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 1,
+        "reposts": 1,
+        "replies": 0,
+        "score": 3
+      }
+    ],
+    "3278828737": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -2538,6 +2743,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -2545,13 +2757,6 @@
       }
     ],
     "2016550762474799104": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -2754,16 +2959,16 @@
         "reposts": 5,
         "replies": 3,
         "score": 25
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "score": 1
       }
     ],
     "1902426675188740096": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -2966,16 +3171,16 @@
         "reposts": 2,
         "replies": 1,
         "score": 10
-      }
-    ],
-    "2067754680726265856": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2067754680726265856": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -3178,16 +3383,228 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
       }
     ],
-    "2109950240685985792": [
+    "1460770877230895106": [
       {
-        "date": "2026-11-10",
+        "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
       },
+      {
+        "date": "2026-11-12",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-13",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 3,
+        "score": 9
+      },
+      {
+        "date": "2026-11-14",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-15",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 3,
+        "score": 9
+      },
+      {
+        "date": "2026-11-16",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-11-17",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-11-18",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-19",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-20",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-21",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-22",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-23",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-24",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-25",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 3,
+        "score": 9
+      },
+      {
+        "date": "2026-11-26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-27",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-28",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-29",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-11-30",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 2,
+        "score": 6
+      },
+      {
+        "date": "2026-12-01",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-02",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-03",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-12-04",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-05",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-12-06",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 2,
+        "score": 6
+      },
+      {
+        "date": "2026-12-07",
+        "likes": 4,
+        "reposts": 4,
+        "replies": 1,
+        "score": 15
+      },
+      {
+        "date": "2026-12-08",
+        "likes": 3,
+        "reposts": 2,
+        "replies": 1,
+        "score": 10
+      },
+      {
+        "date": "2026-12-09",
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "score": 8
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 3,
+        "reposts": 1,
+        "replies": 0,
+        "score": 5
+      }
+    ],
+    "2109950240685985792": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -3390,228 +3807,16 @@
         "reposts": 2,
         "replies": 1,
         "score": 9
-      }
-    ],
-    "1460770877230895106": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
-      {
-        "date": "2026-11-11",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-12",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-13",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 3,
-        "score": 9
-      },
-      {
-        "date": "2026-11-14",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-15",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 3,
-        "score": 9
-      },
-      {
-        "date": "2026-11-16",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-11-17",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-11-18",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-19",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-20",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-21",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-22",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-23",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-24",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-25",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 3,
-        "score": 9
-      },
-      {
-        "date": "2026-11-26",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-27",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-28",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-29",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-11-30",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 2,
-        "score": 6
-      },
-      {
-        "date": "2026-12-01",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-02",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-03",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-12-04",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-05",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-12-06",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 2,
-        "score": 6
-      },
-      {
-        "date": "2026-12-07",
-        "likes": 4,
-        "reposts": 4,
-        "replies": 1,
-        "score": 15
-      },
-      {
-        "date": "2026-12-08",
-        "likes": 3,
-        "reposts": 2,
-        "replies": 1,
-        "score": 10
-      },
-      {
-        "date": "2026-12-09",
-        "likes": 2,
-        "reposts": 0,
-        "replies": 1,
-        "score": 5
       }
     ],
     "1959965664032251904": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -3814,16 +4019,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1472228232028045316": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1472228232028045316": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -4026,16 +4231,16 @@
         "reposts": 2,
         "replies": 1,
         "score": 9
-      }
-    ],
-    "2017205087454801920": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2017205087454801920": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -4238,16 +4443,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1777144620599656448": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1777144620599656448": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -4448,18 +4653,18 @@
         "date": "2026-12-09",
         "likes": 3,
         "reposts": 0,
+        "replies": 2,
+        "score": 9
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 2,
+        "reposts": 1,
         "replies": 0,
-        "score": 3
+        "score": 4
       }
     ],
     "1778083287237357570": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -4662,16 +4867,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1455511834753003526": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1455511834753003526": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -4874,16 +5079,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2119926394838712320": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2119926394838712320": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -5086,16 +5291,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1923807150406762500": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1923807150406762500": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -5298,16 +5503,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1877725542079778816": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1877725542079778816": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -5506,6 +5711,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -5514,13 +5726,6 @@
     ],
     "1875925647023108096": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -5718,6 +5923,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -5726,13 +5938,6 @@
     ],
     "1255838333189664768": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -5934,16 +6139,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2122765883659415552": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2122765883659415552": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -6146,16 +6351,16 @@
         "reposts": 1,
         "replies": 1,
         "score": 6
-      }
-    ],
-    "1807231226656309248": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1807231226656309248": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -6358,16 +6563,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2115050620961075200": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2115050620961075200": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -6570,16 +6775,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1649603197584003072": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1649603197584003072": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -6782,16 +6987,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 2
-      }
-    ],
-    "1799044165340401664": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1799044165340401664": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -6994,16 +7199,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1893301281252405248": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1893301281252405248": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -7206,16 +7411,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2122388336610287616": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2122388336610287616": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -7418,16 +7623,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1325283492188577793": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1325283492188577793": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -7630,16 +7835,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1662711468238995456": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1662711468238995456": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -7842,16 +8047,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1923980807716339716": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1923980807716339716": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -8054,16 +8259,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1778710487267512320": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1778710487267512320": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -8266,16 +8471,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 1
-      }
-    ],
-    "2076304723192475649": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "2076304723192475649": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -8474,6 +8679,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -8482,13 +8694,6 @@
     ],
     "1846323030609612801": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -8690,16 +8895,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1755197982062886912": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1755197982062886912": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -8902,16 +9107,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1810322540117852160": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1810322540117852160": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -9110,6 +9315,13 @@
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -9118,13 +9330,6 @@
     ],
     "1766461540025479168": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -9326,16 +9531,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1595863730075615236": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1595863730075615236": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -9538,16 +9743,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1504511857817792514": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1504511857817792514": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -9750,16 +9955,16 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "1588816146895183872": [
+      },
       {
-        "date": "2026-11-10",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
         "score": 0
-      },
+      }
+    ],
+    "1588816146895183872": [
       {
         "date": "2026-11-11",
         "likes": 0,
@@ -9962,214 +10167,9 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "2072655842428571648": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
       },
       {
-        "date": "2026-11-11",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-12",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-13",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-14",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "score": 3
-      },
-      {
-        "date": "2026-11-15",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-16",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-17",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-18",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-19",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-20",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-21",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-22",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-23",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-24",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-25",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-26",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-27",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-28",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-29",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-30",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-01",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-02",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-03",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-04",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-05",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-06",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-07",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-08",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -10178,13 +10178,6 @@
     ],
     "1084513356667592706": [
       {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
         "date": "2026-11-11",
         "likes": 0,
         "reposts": 0,
@@ -10386,426 +10379,433 @@
         "reposts": 0,
         "replies": 0,
         "score": 0
-      }
-    ],
-    "960542719071354880": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
       },
       {
-        "date": "2026-11-11",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-12",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-13",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-14",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-15",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-16",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-17",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-18",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-19",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-20",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-21",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-22",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-23",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-24",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-25",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-26",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-27",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-28",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-29",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-30",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-01",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-02",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-03",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-04",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-05",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-06",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-07",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-08",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-09",
-        "likes": 1,
-        "reposts": 0,
-        "replies": 1,
-        "score": 4
-      }
-    ],
-    "2110703476451807233": [
-      {
-        "date": "2026-11-10",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-11",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-12",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-13",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-14",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-15",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-16",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-17",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-18",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-19",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-20",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-21",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-22",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-23",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-24",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-25",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-26",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-27",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-28",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-29",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-11-30",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-01",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-02",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-03",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-04",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-05",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-06",
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "score": 0
-      },
-      {
-        "date": "2026-12-07",
+        "date": "2026-12-10",
         "likes": 1,
         "reposts": 0,
         "replies": 0,
         "score": 1
+      }
+    ],
+    "1854363201313628160": [
+      {
+        "date": "2026-11-11",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-12",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-13",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-14",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-15",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-16",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-17",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-18",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-19",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-20",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-21",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-22",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-23",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-24",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-25",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-27",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-28",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-29",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-30",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-01",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-02",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-03",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-04",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-05",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-06",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-07",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
       },
       {
         "date": "2026-12-08",
-        "likes": 2,
-        "reposts": 1,
+        "likes": 0,
+        "reposts": 0,
         "replies": 0,
-        "score": 4
+        "score": 0
       },
       {
         "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      }
+    ],
+    "2072655842428571648": [
+      {
+        "date": "2026-11-11",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-12",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-13",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-14",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "score": 3
+      },
+      {
+        "date": "2026-11-15",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-16",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-17",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-18",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-19",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-20",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-21",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-22",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-23",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-24",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-25",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-27",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-28",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-29",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-11-30",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-01",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-02",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-03",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-04",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-05",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-06",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-07",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-08",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-09",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      {
+        "date": "2026-12-10",
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -10854,6 +10854,10 @@
       "username": "AlexaVictore60",
       "name": "Alexa V"
     },
+    "2874186052": {
+      "username": "Ab_Jhaleel",
+      "name": "Aebeeh"
+    },
     "3278828737": {
       "username": "0o20_",
       "name": "Lena Crypto"
@@ -10870,13 +10874,13 @@
       "username": "Everything6900",
       "name": "Everything Is A Memecoin"
     },
-    "2109950240685985792": {
-      "username": "Brunozeal445",
-      "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ"
-    },
     "1460770877230895106": {
       "username": "JFlow53",
       "name": "John 🌹"
+    },
+    "2109950240685985792": {
+      "username": "Brunozeal445",
+      "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ"
     },
     "1959965664032251904": {
       "username": "ZakePawpatrol",
@@ -10998,21 +11002,17 @@
       "username": "paullr2022",
       "name": "Paullr2022"
     },
-    "2072655842428571648": {
-      "username": "ousmaneGEE",
-      "name": "OusmaneG"
-    },
     "1084513356667592706": {
       "username": "DocOnChainX",
       "name": "Doc"
     },
-    "960542719071354880": {
-      "username": "558Ax",
-      "name": "MR Whale Official 🐋"
+    "1854363201313628160": {
+      "username": "RealKing_dave",
+      "name": "REX D∆V£🌱"
     },
-    "2110703476451807233": {
-      "username": "kimwfaist",
-      "name": "Kim Faist | lyonbars.gold"
+    "2072655842428571648": {
+      "username": "ousmaneGEE",
+      "name": "OusmaneG"
     }
   }
 }
