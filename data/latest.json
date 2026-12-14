@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:33:39.224Z",
+  "generated_at": "2026-12-14T12:58:49.513Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,7 +7,7 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 478,
+  "tracked_posts": 467,
   "last_full_sweep": "2026-12-13T17:22:41.293Z",
   "estimated_month_spend_usd": 9.604,
   "budget_month_usd": 15,
@@ -30,8 +30,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2101271147879055360/oJ0AT9sk_normal.jpg",
       "likes": 55,
       "reposts": 30,
-      "replies": 38,
-      "score": 229,
+      "replies": 34,
+      "score": 217,
       "rank": 2
     },
     {
@@ -46,17 +46,6 @@
       "rank": 3
     },
     {
-      "user_id": "1460770877230895106",
-      "username": "JFlow53",
-      "name": "John 🌹",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/1951173782053568513/8mzosUec_normal.jpg",
-      "likes": 28,
-      "reposts": 15,
-      "replies": 23,
-      "score": 127,
-      "rank": 4
-    },
-    {
       "user_id": "2109950240685985792",
       "username": "Brunozeal445",
       "name": "ʙʀᴜɴᴏ ᴢᴇᴀʟ",
@@ -65,6 +54,17 @@
       "reposts": 21,
       "replies": 16,
       "score": 126,
+      "rank": 4
+    },
+    {
+      "user_id": "1460770877230895106",
+      "username": "JFlow53",
+      "name": "John 🌹",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/1951173782053568513/8mzosUec_normal.jpg",
+      "likes": 28,
+      "reposts": 15,
+      "replies": 20,
+      "score": 118,
       "rank": 5
     },
     {
@@ -74,8 +74,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2130251239762104320/1MSyetW7_normal.jpg",
       "likes": 8,
       "reposts": 0,
-      "replies": 35,
-      "score": 113,
+      "replies": 34,
+      "score": 110,
       "rank": 6
     },
     {
@@ -167,16 +167,6 @@
       "rank": 14
     },
     {
-      "user_id": "1877725542079778816",
-      "username": "1877725542079778816",
-      "name": "Unknown",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 12,
-      "score": 36,
-      "rank": 15
-    },
-    {
       "user_id": "1875925647023108096",
       "username": "Princessaahhh",
       "name": "Princessah🍀💫",
@@ -184,6 +174,16 @@
       "likes": 5,
       "reposts": 5,
       "replies": 6,
+      "score": 33,
+      "rank": 15
+    },
+    {
+      "user_id": "1877725542079778816",
+      "username": "1877725542079778816",
+      "name": "Unknown",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 11,
       "score": 33,
       "rank": 16
     },
@@ -232,17 +232,6 @@
       "rank": 20
     },
     {
-      "user_id": "2115050620961075200",
-      "username": "GMFRENSUPPORT",
-      "name": "GMFRENS SUPPORTERS 🌞",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2115051776441540608/N9m8hicB_normal.jpg",
-      "likes": 3,
-      "reposts": 4,
-      "replies": 4,
-      "score": 23,
-      "rank": 21
-    },
-    {
       "user_id": "1799044165340401664",
       "username": "Bgzyy17",
       "name": "Oleguns17🐇",
@@ -251,7 +240,7 @@
       "reposts": 0,
       "replies": 4,
       "score": 22,
-      "rank": 22
+      "rank": 21
     },
     {
       "user_id": "1893301281252405248",
@@ -262,6 +251,17 @@
       "reposts": 0,
       "replies": 5,
       "score": 21,
+      "rank": 22
+    },
+    {
+      "user_id": "2115050620961075200",
+      "username": "GMFRENSUPPORT",
+      "name": "GMFRENS SUPPORTERS 🌞",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2115051776441540608/N9m8hicB_normal.jpg",
+      "likes": 3,
+      "reposts": 4,
+      "replies": 3,
+      "score": 20,
       "rank": 23
     },
     {
