@@ -5864,21 +5864,6 @@
     "last_checked_retweet_count": 10,
     "fetched_at": "2026-12-06T11:41:52.761Z"
   },
-  "2122464810558247114": {
-    "created_at": "2026-11-16T23:00:18.000Z",
-    "public_metrics": {
-      "bookmark_count": 0,
-      "impression_count": 170,
-      "like_count": 17,
-      "quote_count": 0,
-      "reply_count": 4,
-      "retweet_count": 5
-    },
-    "published_at": "2026-11-16T23:00:18.000Z",
-    "last_checked_like_count": 17,
-    "last_checked_retweet_count": 5,
-    "fetched_at": "2026-12-06T11:41:52.855Z"
-  },
   "2129530470656303351": {
     "created_at": "2026-12-06T10:56:43.000Z",
     "public_metrics": {
