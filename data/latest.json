@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:39:44.188Z",
+  "generated_at": "2026-12-19T01:56:00.982Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,7 +7,7 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 400,
+  "tracked_posts": 398,
   "last_full_sweep": "2026-12-18T09:22:58.951Z",
   "estimated_month_spend_usd": 9.604,
   "budget_month_usd": 15,
@@ -19,8 +19,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2103890497731432448/YmwBDVf2_normal.jpg",
       "likes": 78,
       "reposts": 46,
-      "replies": 47,
-      "score": 311,
+      "replies": 45,
+      "score": 305,
       "rank": 1
     },
     {
@@ -107,8 +107,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2130251239762104320/1MSyetW7_normal.jpg",
       "likes": 7,
       "reposts": 0,
-      "replies": 22,
-      "score": 73,
+      "replies": 21,
+      "score": 70,
       "rank": 9
     },
     {
@@ -118,8 +118,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2063609211289001984/6vHO_4pD_normal.jpg",
       "likes": 13,
       "reposts": 5,
-      "replies": 13,
-      "score": 62,
+      "replies": 12,
+      "score": 59,
       "rank": 10
     },
     {
@@ -189,17 +189,6 @@
       "rank": 16
     },
     {
-      "user_id": "2119926394838712320",
-      "username": "Abusufyannsx5",
-      "name": "Abusufyan",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2121936566587146240/SYg88sBg_normal.jpg",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 8,
-      "score": 24,
-      "rank": 17
-    },
-    {
       "user_id": "1649603197584003072",
       "username": "BIENVENIDO1971",
       "name": "BIENVENIDO DECAMPS",
@@ -208,7 +197,7 @@
       "reposts": 2,
       "replies": 1,
       "score": 23,
-      "rank": 18
+      "rank": 17
     },
     {
       "user_id": "1893301281252405248",
@@ -219,18 +208,18 @@
       "reposts": 0,
       "replies": 5,
       "score": 21,
-      "rank": 19
+      "rank": 18
     },
     {
-      "user_id": "2122765883659415552",
-      "username": "Hope4Changee",
-      "name": "HFC ☮️",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2122775796095840257/j2N3z5Xf_normal.jpg",
-      "likes": 2,
-      "reposts": 1,
-      "replies": 5,
-      "score": 19,
-      "rank": 20
+      "user_id": "2119926394838712320",
+      "username": "Abusufyannsx5",
+      "name": "Abusufyan",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2121936566587146240/SYg88sBg_normal.jpg",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 7,
+      "score": 21,
+      "rank": 19
     },
     {
       "user_id": "1662711468238995456",
@@ -241,7 +230,7 @@
       "reposts": 2,
       "replies": 2,
       "score": 19,
-      "rank": 21
+      "rank": 20
     },
     {
       "user_id": "2362604755",
@@ -252,7 +241,7 @@
       "reposts": 1,
       "replies": 1,
       "score": 18,
-      "rank": 22
+      "rank": 21
     },
     {
       "user_id": "2122388336610287616",
@@ -263,7 +252,7 @@
       "reposts": 9,
       "replies": 0,
       "score": 18,
-      "rank": 23
+      "rank": 22
     },
     {
       "user_id": "1923980807716339716",
@@ -274,7 +263,7 @@
       "reposts": 3,
       "replies": 2,
       "score": 17,
-      "rank": 24
+      "rank": 23
     },
     {
       "user_id": "2115050620961075200",
@@ -285,7 +274,7 @@
       "reposts": 4,
       "replies": 2,
       "score": 17,
-      "rank": 25
+      "rank": 24
     },
     {
       "user_id": "169162182",
@@ -296,7 +285,7 @@
       "reposts": 0,
       "replies": 4,
       "score": 16,
-      "rank": 26
+      "rank": 25
     },
     {
       "user_id": "1325283492188577793",
@@ -307,7 +296,7 @@
       "reposts": 3,
       "replies": 2,
       "score": 16,
-      "rank": 27
+      "rank": 26
     },
     {
       "user_id": "1778710487267512320",
@@ -318,7 +307,7 @@
       "reposts": 0,
       "replies": 1,
       "score": 14,
-      "rank": 28
+      "rank": 27
     },
     {
       "user_id": "2076304723192475649",
@@ -329,7 +318,7 @@
       "reposts": 1,
       "replies": 3,
       "score": 14,
-      "rank": 29
+      "rank": 28
     },
     {
       "user_id": "1846323030609612801",
@@ -340,7 +329,7 @@
       "reposts": 0,
       "replies": 1,
       "score": 13,
-      "rank": 30
+      "rank": 29
     },
     {
       "user_id": "1799044165340401664",
@@ -350,6 +339,17 @@
       "likes": 10,
       "reposts": 0,
       "replies": 1,
+      "score": 13,
+      "rank": 30
+    },
+    {
+      "user_id": "2122765883659415552",
+      "username": "Hope4Changee",
+      "name": "HFC ☮️",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2122775796095840257/j2N3z5Xf_normal.jpg",
+      "likes": 2,
+      "reposts": 1,
+      "replies": 3,
       "score": 13,
       "rank": 31
     },
@@ -420,16 +420,6 @@
       "rank": 37
     },
     {
-      "user_id": "1877725542079778816",
-      "username": "1877725542079778816",
-      "name": "Unknown",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 3,
-      "score": 9,
-      "rank": 38
-    },
-    {
       "user_id": "186195415",
       "username": "TheLadyCrypt0",
       "name": "The Lady Crypto",
@@ -438,7 +428,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 8,
-      "rank": 39
+      "rank": 38
     },
     {
       "user_id": "617408244",
@@ -449,7 +439,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 8,
-      "rank": 40
+      "rank": 39
     },
     {
       "user_id": "2506260212",
@@ -460,7 +450,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 8,
-      "rank": 41
+      "rank": 40
     },
     {
       "user_id": "3278828737",
@@ -471,7 +461,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 8,
-      "rank": 42
+      "rank": 41
     },
     {
       "user_id": "1588816146895183872",
@@ -482,7 +472,7 @@
       "reposts": 3,
       "replies": 0,
       "score": 8,
-      "rank": 43
+      "rank": 42
     },
     {
       "user_id": "2047418686261403648",
@@ -493,7 +483,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 8,
-      "rank": 44
+      "rank": 43
     },
     {
       "user_id": "744314137",
@@ -504,7 +494,7 @@
       "reposts": 0,
       "replies": 2,
       "score": 7,
-      "rank": 45
+      "rank": 44
     },
     {
       "user_id": "2110703476451807233",
@@ -515,7 +505,7 @@
       "reposts": 1,
       "replies": 0,
       "score": 6,
-      "rank": 46
+      "rank": 45
     },
     {
       "user_id": "960542719071354880",
@@ -526,7 +516,7 @@
       "reposts": 0,
       "replies": 1,
       "score": 6,
-      "rank": 47
+      "rank": 46
     },
     {
       "user_id": "1864617680868634624",
@@ -537,11 +527,21 @@
       "reposts": 0,
       "replies": 1,
       "score": 6,
-      "rank": 48
+      "rank": 47
     },
     {
       "user_id": "2106459869523931136",
       "username": "2106459869523931136",
+      "name": "Unknown",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 2,
+      "score": 6,
+      "rank": 48
+    },
+    {
+      "user_id": "1877725542079778816",
+      "username": "1877725542079778816",
       "name": "Unknown",
       "likes": 0,
       "reposts": 0,
