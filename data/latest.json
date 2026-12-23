@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:15:46.934Z",
+  "generated_at": "2026-12-23T01:06:32.608Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,7 +7,7 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 312,
+  "tracked_posts": 310,
   "last_full_sweep": "2026-12-22T09:59:50.691Z",
   "estimated_month_spend_usd": 9.604,
   "budget_month_usd": 15,
@@ -19,8 +19,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2103890497731432448/YmwBDVf2_normal.jpg",
       "likes": 69,
       "reposts": 39,
-      "replies": 40,
-      "score": 267,
+      "replies": 37,
+      "score": 258,
       "rank": 1
     },
     {
@@ -30,8 +30,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2067755629498740736/9-lSsVJr_normal.jpg",
       "likes": 44,
       "reposts": 36,
-      "replies": 19,
-      "score": 173,
+      "replies": 17,
+      "score": 167,
       "rank": 2
     },
     {
@@ -41,8 +41,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2101271147879055360/oJ0AT9sk_normal.jpg",
       "likes": 48,
       "reposts": 26,
-      "replies": 22,
-      "score": 166,
+      "replies": 20,
+      "score": 160,
       "rank": 3
     },
     {
@@ -96,8 +96,8 @@
       "profile_image_url": "https://pbs.twimg.com/profile_images/2128143221264097280/tbSssrB__normal.jpg",
       "likes": 28,
       "reposts": 1,
-      "replies": 18,
-      "score": 84,
+      "replies": 17,
+      "score": 81,
       "rank": 8
     },
     {
@@ -112,17 +112,6 @@
       "rank": 9
     },
     {
-      "user_id": "1959965664032251904",
-      "username": "ZakePawpatrol",
-      "name": "Zeke",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2130251239762104320/1MSyetW7_normal.jpg",
-      "likes": 3,
-      "reposts": 0,
-      "replies": 14,
-      "score": 45,
-      "rank": 10
-    },
-    {
       "user_id": "1778083287237357570",
       "username": "Azarartistnft",
       "name": "Azar",
@@ -131,7 +120,7 @@
       "reposts": 4,
       "replies": 8,
       "score": 41,
-      "rank": 11
+      "rank": 10
     },
     {
       "user_id": "1875925647023108096",
@@ -141,6 +130,17 @@
       "likes": 5,
       "reposts": 5,
       "replies": 6,
+      "score": 33,
+      "rank": 11
+    },
+    {
+      "user_id": "1959965664032251904",
+      "username": "ZakePawpatrol",
+      "name": "Zeke",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2130251239762104320/1MSyetW7_normal.jpg",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 10,
       "score": 33,
       "rank": 12
     },
@@ -233,17 +233,6 @@
       "rank": 20
     },
     {
-      "user_id": "2869251",
-      "username": "NIghtRave",
-      "name": "RλVƐ 🀢",
-      "profile_image_url": "https://pbs.twimg.com/profile_images/2118287106275426304/pDC7wLQ6_normal.jpg",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 5,
-      "score": 15,
-      "rank": 21
-    },
-    {
       "user_id": "1778710487267512320",
       "username": "KryptonitGER",
       "name": "Kryptonit",
@@ -252,7 +241,7 @@
       "reposts": 0,
       "replies": 1,
       "score": 14,
-      "rank": 22
+      "rank": 21
     },
     {
       "user_id": "2115050620961075200",
@@ -263,7 +252,7 @@
       "reposts": 3,
       "replies": 2,
       "score": 14,
-      "rank": 23
+      "rank": 22
     },
     {
       "user_id": "2076304723192475649",
@@ -274,7 +263,7 @@
       "reposts": 1,
       "replies": 3,
       "score": 14,
-      "rank": 24
+      "rank": 23
     },
     {
       "user_id": "1799044165340401664",
@@ -285,7 +274,7 @@
       "reposts": 0,
       "replies": 1,
       "score": 13,
-      "rank": 25
+      "rank": 24
     },
     {
       "user_id": "1755197982062886912",
@@ -295,6 +284,17 @@
       "likes": 1,
       "reposts": 1,
       "replies": 3,
+      "score": 12,
+      "rank": 25
+    },
+    {
+      "user_id": "2869251",
+      "username": "NIghtRave",
+      "name": "RλVƐ 🀢",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2118287106275426304/pDC7wLQ6_normal.jpg",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 4,
       "score": 12,
       "rank": 26
     },
