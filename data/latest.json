@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:12:56.788Z",
+  "generated_at": "2026-12-25T09:58:15.601Z",
   "account": "gmfrenmeme",
   "window_days": 30,
   "weights": {
@@ -7,7 +7,7 @@
     "repost": 2,
     "reply": 3
   },
-  "tracked_posts": 288,
+  "tracked_posts": 280,
   "last_full_sweep": "2026-12-24T10:03:51.520Z",
   "estimated_month_spend_usd": 9.604,
   "budget_month_usd": 15,
