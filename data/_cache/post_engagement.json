@@ -2923,21 +2923,6 @@
     "last_checked_retweet_count": 0,
     "fetched_at": "2026-12-06T11:41:33.518Z"
   },
-  "2126451092292559215": {
-    "created_at": "2026-11-27T23:00:22.000Z",
-    "public_metrics": {
-      "bookmark_count": 1,
-      "impression_count": 124,
-      "like_count": 8,
-      "quote_count": 0,
-      "reply_count": 2,
-      "retweet_count": 4
-    },
-    "published_at": "2026-11-27T23:00:22.000Z",
-    "last_checked_like_count": 8,
-    "last_checked_retweet_count": 4,
-    "fetched_at": "2026-12-06T11:41:33.626Z"
-  },
   "2129530470656303351": {
     "created_at": "2026-12-06T10:56:43.000Z",
     "public_metrics": {
