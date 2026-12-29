@@ -2671,66 +2671,6 @@
     "last_checked_retweet_count": 10,
     "fetched_at": "2026-12-06T11:41:31.798Z"
   },
-  "2126995106330816975": {
-    "created_at": "2026-11-29T11:02:05.000Z",
-    "public_metrics": {
-      "bookmark_count": 0,
-      "impression_count": 41,
-      "like_count": 1,
-      "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 0
-    },
-    "published_at": "2026-11-29T11:02:05.000Z",
-    "last_checked_like_count": 1,
-    "last_checked_retweet_count": 0,
-    "fetched_at": "2026-12-06T11:41:31.904Z"
-  },
-  "2126994633054110140": {
-    "created_at": "2026-11-29T11:00:12.000Z",
-    "public_metrics": {
-      "bookmark_count": 0,
-      "impression_count": 17,
-      "like_count": 1,
-      "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 0
-    },
-    "published_at": "2026-11-29T11:00:12.000Z",
-    "last_checked_like_count": 1,
-    "last_checked_retweet_count": 0,
-    "fetched_at": "2026-12-06T11:41:32.004Z"
-  },
-  "2126993105966780481": {
-    "created_at": "2026-11-29T10:54:08.000Z",
-    "public_metrics": {
-      "bookmark_count": 1,
-      "impression_count": 29,
-      "like_count": 2,
-      "quote_count": 0,
-      "reply_count": 2,
-      "retweet_count": 0
-    },
-    "published_at": "2026-11-29T10:54:08.000Z",
-    "last_checked_like_count": 2,
-    "last_checked_retweet_count": 0,
-    "fetched_at": "2026-12-06T11:41:32.115Z"
-  },
-  "2126993012710674670": {
-    "created_at": "2026-11-29T10:53:46.000Z",
-    "public_metrics": {
-      "bookmark_count": 0,
-      "impression_count": 112,
-      "like_count": 4,
-      "quote_count": 0,
-      "reply_count": 0,
-      "retweet_count": 1
-    },
-    "published_at": "2026-11-29T10:53:46.000Z",
-    "last_checked_like_count": 4,
-    "last_checked_retweet_count": 1,
-    "fetched_at": "2026-12-06T11:41:32.210Z"
-  },
   "2129530470656303351": {
     "created_at": "2026-12-06T10:56:43.000Z",
     "public_metrics": {
