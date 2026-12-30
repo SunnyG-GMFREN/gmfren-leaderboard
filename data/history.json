@@ -6572,7 +6572,7 @@
         "score": 0
       }
     ],
-    "1799044165340401664": [
+    "1755197982062886912": [
       {
         "date": "2026-12-01",
         "likes": 0,
@@ -6584,8 +6584,8 @@
         "date": "2026-12-02",
         "likes": 0,
         "reposts": 0,
-        "replies": 1,
-        "score": 3
+        "replies": 3,
+        "score": 9
       },
       {
         "date": "2026-12-03",
@@ -6617,10 +6617,10 @@
       },
       {
         "date": "2026-12-07",
-        "likes": 1,
+        "likes": 0,
         "reposts": 0,
         "replies": 0,
-        "score": 1
+        "score": 0
       },
       {
         "date": "2026-12-08",
@@ -6784,7 +6784,7 @@
         "score": 0
       }
     ],
-    "1755197982062886912": [
+    "1799044165340401664": [
       {
         "date": "2026-12-01",
         "likes": 0,
@@ -6796,8 +6796,8 @@
         "date": "2026-12-02",
         "likes": 0,
         "reposts": 0,
-        "replies": 3,
-        "score": 9
+        "replies": 1,
+        "score": 3
       },
       {
         "date": "2026-12-03",
@@ -6829,10 +6829,10 @@
       },
       {
         "date": "2026-12-07",
-        "likes": 0,
+        "likes": 1,
         "reposts": 0,
         "replies": 0,
-        "score": 0
+        "score": 1
       },
       {
         "date": "2026-12-08",
@@ -10934,13 +10934,13 @@
       "username": "ZakePawpatrol",
       "name": "Zeke"
     },
-    "1799044165340401664": {
-      "username": "Bgzyy17",
-      "name": "Oleguns17🐇"
-    },
     "1755197982062886912": {
       "username": "AbdullahiY86943",
       "name": "Abdullahi Yahaya"
+    },
+    "1799044165340401664": {
+      "username": "Bgzyy17",
+      "name": "Oleguns17🐇"
     },
     "2076304723192475649": {
       "username": "bmzaxs",
