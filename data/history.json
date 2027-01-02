@@ -8268,7 +8268,7 @@
         "score": 0
       }
     ],
-    "1846323030609612801": [
+    "1084513356667592706": [
       {
         "date": "2026-12-04",
         "likes": 0,
@@ -8287,8 +8287,8 @@
         "date": "2026-12-06",
         "likes": 0,
         "reposts": 0,
-        "replies": 0,
-        "score": 0
+        "replies": 1,
+        "score": 3
       },
       {
         "date": "2026-12-07",
@@ -8299,10 +8299,10 @@
       },
       {
         "date": "2026-12-08",
-        "likes": 2,
+        "likes": 0,
         "reposts": 0,
         "replies": 0,
-        "score": 2
+        "score": 0
       },
       {
         "date": "2026-12-09",
@@ -8313,10 +8313,10 @@
       },
       {
         "date": "2026-12-10",
-        "likes": 0,
+        "likes": 1,
         "reposts": 0,
         "replies": 0,
-        "score": 0
+        "score": 1
       },
       {
         "date": "2026-12-11",
@@ -8480,7 +8480,7 @@
         "score": 0
       }
     ],
-    "1084513356667592706": [
+    "1846323030609612801": [
       {
         "date": "2026-12-04",
         "likes": 0,
@@ -8499,8 +8499,8 @@
         "date": "2026-12-06",
         "likes": 0,
         "reposts": 0,
-        "replies": 1,
-        "score": 3
+        "replies": 0,
+        "score": 0
       },
       {
         "date": "2026-12-07",
@@ -8511,10 +8511,10 @@
       },
       {
         "date": "2026-12-08",
-        "likes": 0,
+        "likes": 2,
         "reposts": 0,
         "replies": 0,
-        "score": 0
+        "score": 2
       },
       {
         "date": "2026-12-09",
@@ -8525,10 +8525,10 @@
       },
       {
         "date": "2026-12-10",
-        "likes": 1,
+        "likes": 0,
         "reposts": 0,
         "replies": 0,
-        "score": 1
+        "score": 0
       },
       {
         "date": "2026-12-11",
@@ -10966,13 +10966,13 @@
       "username": "Hope4Changee",
       "name": "HFC ☮️"
     },
-    "1846323030609612801": {
-      "username": "keepwinnerr",
-      "name": "RYZANN ∆"
-    },
     "1084513356667592706": {
       "username": "DocOnChainX",
       "name": "Doc"
+    },
+    "1846323030609612801": {
+      "username": "keepwinnerr",
+      "name": "RYZANN ∆"
     },
     "1203319588135399424": {
       "username": "iSolCryptoo",
